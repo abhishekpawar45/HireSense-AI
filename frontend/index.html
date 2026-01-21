@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HireSense AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>HireSense AI</h1>
+    <p>AI-powered Resume Screening Platform</p>
+
+    <div class="buttons">
+        <button id="uploadBtn">Upload Resume</button>
+        <input type="file" id="resumeInput" accept=".pdf" hidden>
+
+        <button id="analyzeBtn">Analyze Resume</button>
+        <button id="atsBtn">Check ATS Score</button>
+        <button id="aiBtn">AI Resume Feedback</button>
+    </div>
+
+    <!-- ATS Progress Bar -->
+    <div class="progress-container">
+        <div id="scoreBar"></div>
+    </div>
+
+    <pre id="resumeText"></pre>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
